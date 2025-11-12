@@ -1,0 +1,25 @@
+version: "3.8"
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@db:5432/residential
+      - FLASK_ENV=production
+      - SECRET_KEY=supersecretkey
+    depends_on:
+      - db
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: residential
+    ports:
+      - "5432:5432"
+  # Frontend service is a placeholder — build the Angular app locally and serve with nginx or use `ng serve` in dev.
+  # frontend:
+  #   build: ./frontend
+  #   ports:
+  #     - "4200:80"

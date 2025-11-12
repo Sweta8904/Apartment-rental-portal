@@ -1,0 +1,22 @@
+{
+  "name": "residential-portal-frontend",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "ng serve --host 0.0.0.0",
+    "build": "ng build --configuration production",
+    "test": "ng test"
+  },
+  "dependencies": {
+    "@angular/core": "^20.0.0",
+    "@angular/common": "^20.0.0",
+    "@angular/platform-browser": "^20.0.0",
+    "@angular/platform-browser-dynamic": "^20.0.0",
+    "rxjs": "^7.8.0",
+    "zone.js": "^0.13.0"
+  },
+  "devDependencies": {
+    "@angular/cli": "^20.0.0",
+    "typescript": "~5.2.2"
+  }
+}
